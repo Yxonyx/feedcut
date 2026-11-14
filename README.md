@@ -187,3 +187,5 @@ Rule fixes are the most useful contribution: see [CONTRIBUTING.md](CONTRIBUTING.
 ## License
 
 [Apache-2.0](LICENSE). You may use, change and share Feedcut, also inside your own apps, as long as you keep the license and say what you changed.
+
+Indexed in the [XERJ Corpus Hub](https://hub.xerj.org/corpus/yxonyx--feedcut).
