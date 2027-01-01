@@ -66,5 +66,5 @@ dependencies {
     implementation("com.google.android.material:material:1.14.0")
     testImplementation("junit:junit:4.13.2")
     // android.jar's org.json is only a stub in JVM tests. The real one, for the RuleStore tests.
-    testImplementation("org.json:json:20260814")
+    testImplementation("org.json:json:20261213")
 }
